@@ -3,16 +3,16 @@
 * $a$ = AgeGroups = 5yr groups 
 * $b$ = BroadAgeGroups = 3 age groups, i.e. LT15, 15-64, GE65
 * $s$ = Sex, i.e. female or male
-* $sa$ = SexAgeGroup = combination of AgeGroups en Sex 
+* $sa$ = SexAgeGroup = combination of AgeGroups and Sex 
 * $i$ = grid cell id
-* $r$ = regio id, i.e. LAU-regios
-* $P_i$ = Populatie per 1km gridcell i, obv ARDECO dataset.
-* $E_{is}$ = Populatie per 1 km gridcell i, per sex, obv ESTAT dataset
-* $E_{ib}$ = Populatie per 1 km gridcell i, per BroadAgeGroup, obv ESTAT dataset
-* $Q_{asr}$ = Populatie per LAU regio, uitsplitst per SexAgeGroup
-* $A_i$ = balancing factor, totale populatie in cell i
+* $r$ = region id, i.e. LAU-regios
+* $P_i$ = Population per 1km gridcell i, based on ARDECO dataset.
+* $E_{is}$ = Population per 1 km gridcell i, per sex, based on ESTAT dataset
+* $E_{ib}$ = Population per 1 km gridcell i, per BroadAgeGroup, based on ESTAT dataset
+* $Q_{asr}$ = Population per LAU region, split per SexAgeGroup
+* $A_i$ = balancing factor, total population in cell i
 * $B_{asr}$ = balancing factor SexAgeGroup in region r
-* $X_{asi}$ = resulterende populatie per SexAgeGroup in cell i
+* $X_{asi}$ = resulting population per SexAgeGroup in cell i
 * $I_i^r$= the amount of population in gridcell $i$ that is related to region $r$
 
 ------
