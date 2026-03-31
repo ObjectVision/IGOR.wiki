@@ -1,5 +1,3 @@
-# Algorithm
-
 ← [Home](Home) | [Data](Data) | [Implementation](Implementation)
 
 ---
